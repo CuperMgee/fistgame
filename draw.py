@@ -283,7 +283,6 @@ def draw_hud():
     if hint != "":
         draw_text(hint, font_big, (255, 255, 255), WIDTH / 2, HEIGHT - 60, "center")
 
-    # сообщение сверху
     if game["message_timer"] > 0:
         draw_text(game["message"], font_big, (255, 211, 77), WIDTH / 2, 50, "center")
 
