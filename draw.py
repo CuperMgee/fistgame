@@ -13,7 +13,7 @@ font_title = None
 def setup():
     global screen, font_small, font_medium, font_big, font_title
     screen = pygame.display.set_mode((WIDTH, HEIGHT))
-    pygame.display.set_caption("Street Crime 2D")
+    pygame.display.set_caption("GTAVII")
     names = "arial,dejavusans,liberationsans"
     font_small = pygame.font.SysFont(names, 14)
     font_medium = pygame.font.SysFont(names, 18, True)
@@ -144,9 +144,9 @@ def draw_buildings(cam_x, cam_y):
             r, g, b = building_colors[(i * 7 + j * 13) % 6]
             light = (min(255, r + 25), min(255, g + 25), min(255, b + 25))
             dark = (r // 2, g // 2, b // 2)
-            pygame.draw.rect(screen, (154, 154, 148), (x - 8, y - 8, 206, 206))   # тротуар
-            pygame.draw.rect(screen, (r, g, b), (x, y, 190, 190))                 # здание
-            pygame.draw.rect(screen, light, (x + 14, y + 14, 162, 162))           # крыша
+            pygame.draw.rect(screen, (154, 154, 148), (x - 8, y - 8, 206, 206))   #Тратуар
+            pygame.draw.rect(screen, (r, g, b), (x, y, 190, 190))                 #Здание
+            pygame.draw.rect(screen, light, (x + 14, y + 14, 162, 162))           #Крыша
             pygame.draw.rect(screen, dark, (x + 30 + (i * 5 % 3) * 30, y + 30, 36, 26))
             pygame.draw.rect(screen, dark, (x + 110, y + (j * 7 % 4) * 25 + 80, 30, 40))
 
